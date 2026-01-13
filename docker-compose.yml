@@ -1,6 +1,6 @@
 services:
   app:
-    build: .
+    image: gagangagan/blogged:1.0
     container_name: blogged-app
     ports:
       - "8000:8000"
